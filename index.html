@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtScout — Contemporary Art Gallery &amp; Curated Works</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. Top Announcement Bar -->
+  <div id="announcement-bar" class="announcement-bar">
+    <div class="container-fluid px-4 position-relative d-flex align-items-center justify-content-center">
+      <p class="mb-0 announcement-text">
+        AUTUMN CURATION 2026 — NEW CONTEMPORARY WORKS &amp; PRIVATE VIEWINGS NOW OPEN
+      </p>
+      <button id="close-announcement" class="announcement-close" aria-label="Close announcement">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- 2. Main Navigation -->
+  <header class="main-header sticky-top">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container-fluid px-4 px-lg-5">
+        <a class="navbar-brand brand-logo" href="#hero">ArtScout</a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-lg-center gap-lg-3 me-lg-4">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#new-arrivals">ARTWORKS</a>
+            </li>
+            <li class="nav-item dropdown custom-dropdown">
+              <a class="nav-link dropdown-toggle" href="#featured-artists" id="artistsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                ARTISTS
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="artistsDropdown">
+                <li><a class="dropdown-item" href="#featured-artists">Featured Artists</a></li>
+                <li><a class="dropdown-item" href="#featured-artists">Emerging Voices</a></li>
+                <li><a class="dropdown-item" href="#featured-artists">Sculptors &amp; Ceramists</a></li>
+                <li><a class="dropdown-item" href="#featured-artists">Abstract Painters</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown custom-dropdown">
+              <a class="nav-link dropdown-toggle" href="#art-collections" id="collectionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                COLLECTIONS
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="collectionsDropdown">
+                <li><a class="dropdown-item" href="#art-collections">Monochrome Studies</a></li>
+                <li><a class="dropdown-item" href="#art-collections">Architectural Forms</a></li>
+                <li><a class="dropdown-item" href="#art-collections">Chromatic Expression</a></li>
+                <li><a class="dropdown-item" href="#art-collections">Gallery Installations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about-artscout">ABOUT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">CONTACT</a>
+            </li>
+          </ul>
+
+          <div class="nav-icons d-flex align-items-center gap-3 mt-3 mt-lg-0">
+            <button id="searchToggle" class="icon-btn" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+            <a href="#newsletter" class="icon-btn" aria-label="Account">
+              <i class="bi bi-person"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Minimal Search Bar Drawer -->
+    <div id="searchDrawer" class="search-drawer d-none">
+      <div class="container-fluid px-4 px-lg-5 py-2 d-flex align-items-center gap-3">
+        <i class="bi bi-search text-muted"></i>
+        <input type="text" class="form-control border-0 shadow-none bg-transparent" placeholder="Search artists, artworks, or collections..." />
+        <button id="closeSearch" class="icon-btn" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Full-Width Split Hero Carousel -->
+    <section id="hero" class="hero-section">
+      <div class="container-fluid px-0">
+        <div class="hero-wrapper">
+          <div class="row g-0 align-items-center hero-slide-row">
+            <!-- Left Content -->
+            <div class="col-lg-6 hero-left px-4 px-lg-5 py-5">
+              <div class="hero-text-box mx-auto">
+                <h1 id="heroTitle" class="hero-title">SILENT GEOMETRY<br />IN MOTION</h1>
+                <p id="heroDesc" class="hero-desc">
+                  An exploration of monumental abstract canvases, raw pigment, and spatial balance curated from leading contemporary studios.
+                </p>
+                <a href="#new-arrivals" class="btn btn-gallery mt-3">DISCOVER ART</a>
+              </div>
+            </div>
+
+            <!-- Vertical Divider -->
+            <div class="hero-divider d-none d-lg-block"></div>
+
+            <!-- Right Artwork Image -->
+            <div class="col-lg-6 hero-right">
+              <div class="hero-image-frame">
+                <img id="heroImage" src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1400&q=85" alt="Contemporary abstract painting" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Controls at Bottom -->
+          <div class="hero-controls d-flex align-items-center justify-content-between px-4 px-lg-5 py-3">
+            <div class="hero-counter">
+              <span id="heroIndex">01</span> / <span>03</span>
+            </div>
+            <div class="d-flex gap-3">
+              <button id="heroPrev" class="arrow-btn" aria-label="Previous slide">
+                <i class="bi bi-arrow-left"></i>
+              </button>
+              <button id="heroNext" class="arrow-btn" aria-label="Next slide">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Three-Column Categories Row -->
+    <section id="categories" class="section-padding">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="row g-4">
+          <!-- Col 1: Modern Abstract Painting -->
+          <div class="col-md-4">
+            <a href="#new-arrivals" class="category-card d-block text-decoration-none">
+              <div class="category-img-wrap">
+                <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=900&q=80" alt="Modern Abstract Painting" />
+              </div>
+              <div class="category-meta pt-3">
+                <span class="category-kicker">01 / PAINTING</span>
+                <h3 class="category-title">MODERN ABSTRACT</h3>
+                <span class="category-explore">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Col 2: Ceramic or Metal Sculpture -->
+          <div class="col-md-4">
+            <a href="#new-arrivals" class="category-card d-block text-decoration-none">
+              <div class="category-img-wrap">
+                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80" alt="Ceramic and Metal Sculpture" />
+              </div>
+              <div class="category-meta pt-3">
+                <span class="category-kicker">02 / OBJECTS</span>
+                <h3 class="category-title">SCULPTURAL FORMS</h3>
+                <span class="category-explore">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Col 3: Colorful Contemporary Artwork -->
+          <div class="col-md-4">
+            <a href="#new-arrivals" class="category-card d-block text-decoration-none">
+              <div class="category-img-wrap">
+                <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80" alt="Colorful Contemporary Artwork" />
+              </div>
+              <div class="category-meta pt-3">
+                <span class="category-kicker">03 / MIXED MEDIA</span>
+                <h3 class="category-title">CHROMATIC WORKS</h3>
+                <span class="category-explore">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED ARTISTS Horizontal Carousel -->
+    <section id="featured-artists" class="section-padding border-top-subtle">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="d-flex justify-content-between align-items-end mb-4 pb-2">
+          <div>
+            <span class="section-kicker">CURATED ROSTER</span>
+            <h2 class="section-title mb-0">FEATURED ARTISTS</h2>
+          </div>
+          <div class="d-flex gap-2">
+            <button id="artistsPrev" class="arrow-btn" aria-label="Previous artists">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <button id="artistsNext" class="arrow-btn" aria-label="Next artists">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport">
+          <div id="artistsTrack" class="carousel-track artists-track">
+            <!-- Artist 1 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1515405295579-ba7b45403062?auto=format&fit=crop&w=700&q=80" alt="Work by Elena Vance" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Elena Vance</h3>
+                <p class="artist-field">Abstract Oil &amp; Pigment</p>
+              </div>
+            </article>
+
+            <!-- Artist 2 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=700&q=80" alt="Work by Marcus Lindqvist" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Marcus Lindqvist</h3>
+                <p class="artist-field">Minimalist Landscape</p>
+              </div>
+            </article>
+
+            <!-- Artist 3 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80" alt="Work by Sora Takahashi" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Sora Takahashi</h3>
+                <p class="artist-field">Stoneware &amp; Ceramic</p>
+              </div>
+            </article>
+
+            <!-- Artist 4 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=700&q=80" alt="Work by Julian Mercer" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Julian Mercer</h3>
+                <p class="artist-field">Contemporary Collage</p>
+              </div>
+            </article>
+
+            <!-- Artist 5 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&w=700&q=80" alt="Work by Clara Moreau" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Clara Moreau</h3>
+                <p class="artist-field">Textural Acrylics</p>
+              </div>
+            </article>
+
+            <!-- Artist 6 -->
+            <article class="artist-card">
+              <div class="artist-img-wrap">
+                <img src="https://images.unsplash.com/photo-1577720580479-7d839d829c73?auto=format&fit=crop&w=700&q=80" alt="Work by Mateo Rossi" />
+              </div>
+              <div class="pt-3">
+                <h3 class="artist-name">Mateo Rossi</h3>
+                <p class="artist-field">Bronze &amp; Steel</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. NEW ARRIVALS Horizontal Carousel (4 visible, varied aspect ratios) -->
+    <section id="new-arrivals" class="section-padding border-top-subtle">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="d-flex justify-content-between align-items-end mb-4 pb-2">
+          <div>
+            <span class="section-kicker">RECENTLY ACQUIRED</span>
+            <h2 class="section-title mb-0">NEW ARRIVALS</h2>
+          </div>
+          <div class="d-flex gap-2">
+            <button id="arrivalsPrev" class="arrow-btn" aria-label="Previous artworks">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <button id="arrivalsNext" class="arrow-btn" aria-label="Next artworks">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport">
+          <div id="arrivalsTrack" class="carousel-track arrivals-track">
+            <!-- Artwork 1 (Portrait) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-portrait">
+                <img src="https://images.unsplash.com/photo-1578926288207-a90a5366759d?auto=format&fit=crop&w=700&q=80" alt="Ochre Horizon" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Elena Vance</p>
+                <h3 class="arrival-title mb-1">Ochre Horizon IV</h3>
+                <p class="arrival-specs mb-1">120 × 160 cm · Oil on linen</p>
+                <p class="arrival-price mb-0">$4,800</p>
+              </div>
+            </article>
+
+            <!-- Artwork 2 (Square) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-square">
+                <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=700&q=80" alt="Kinetic Cobalt" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Julian Mercer</p>
+                <h3 class="arrival-title mb-1">Kinetic Cobalt</h3>
+                <p class="arrival-specs mb-1">100 × 100 cm · Mixed media</p>
+                <p class="arrival-price mb-0">$3,200</p>
+              </div>
+            </article>
+
+            <!-- Artwork 3 (Landscape) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-landscape">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="Studio Fragment" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Clara Moreau</p>
+                <h3 class="arrival-title mb-1">Studio Fragment II</h3>
+                <p class="arrival-specs mb-1">150 × 100 cm · Acrylic on canvas</p>
+                <p class="arrival-price mb-0">$5,400</p>
+              </div>
+            </article>
+
+            <!-- Artwork 4 (Portrait) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-portrait">
+                <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&w=700&q=80" alt="Monolith Vessel" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Sora Takahashi</p>
+                <h3 class="arrival-title mb-1">Monolith Vessel</h3>
+                <p class="arrival-specs mb-1">45 × 28 cm · Raw stoneware</p>
+                <p class="arrival-price mb-0">$2,600</p>
+              </div>
+            </article>
+
+            <!-- Artwork 5 (Square) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-square">
+                <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=700&q=80" alt="Chromatic Drift" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Marcus Lindqvist</p>
+                <h3 class="arrival-title mb-1">Chromatic Drift</h3>
+                <p class="arrival-specs mb-1">90 × 90 cm · Pigment on wood</p>
+                <p class="arrival-price mb-0">$3,900</p>
+              </div>
+            </article>
+
+            <!-- Artwork 6 (Landscape) -->
+            <article class="arrival-card">
+              <div class="arrival-img-wrap ratio-landscape">
+                <img src="https://images.unsplash.com/photo-1576016770956-debb63d92058?auto=format&fit=crop&w=800&q=80" alt="Quiet Architecture" />
+              </div>
+              <div class="arrival-meta pt-3">
+                <p class="arrival-artist mb-1">Mateo Rossi</p>
+                <h3 class="arrival-title mb-1">Quiet Architecture</h3>
+                <p class="arrival-specs mb-1">180 × 110 cm · Wall relief</p>
+                <p class="arrival-price mb-0">$6,500</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ART COLLECTIONS (Varied Sizes Grid) -->
+    <section id="art-collections" class="section-padding border-top-subtle">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="mb-4 pb-2">
+          <span class="section-kicker">THEMATIC EXHIBITIONS</span>
+          <h2 class="section-title mb-0">ART COLLECTIONS</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Wide Card -->
+          <div class="col-lg-8">
+            <a href="#new-arrivals" class="collection-card collection-wide d-block">
+              <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1400&q=80" alt="Architectural Spaces Collection" />
+              <div class="collection-overlay">
+                <h3 class="collection-name">ARCHITECTURAL SPACES</h3>
+                <span class="btn btn-collection">VIEW COLLECTION</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Vertical / Tall Card -->
+          <div class="col-lg-4">
+            <a href="#new-arrivals" class="collection-card collection-tall d-block">
+              <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80" alt="Chromatic Expression Collection" />
+              <div class="collection-overlay">
+                <h3 class="collection-name">CHROMATIC EXPRESSION</h3>
+                <span class="btn btn-collection">VIEW COLLECTION</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Square Card -->
+          <div class="col-md-6 col-lg-4">
+            <a href="#new-arrivals" class="collection-card collection-square d-block">
+              <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=800&q=80" alt="Gallery Installations Collection" />
+              <div class="collection-overlay">
+                <h3 class="collection-name">GALLERY INSTALLATIONS</h3>
+                <span class="btn btn-collection">VIEW COLLECTION</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Wide Card -->
+          <div class="col-md-6 col-lg-8">
+            <a href="#new-arrivals" class="collection-card collection-wide d-block">
+              <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1400&q=80" alt="Monochrome Studies Collection" />
+              <div class="collection-overlay">
+                <h3 class="collection-name">MONOCHROME STUDIES</h3>
+                <span class="btn btn-collection">VIEW COLLECTION</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ABOUT ARTSCOUT (Two-Column Row) -->
+    <section id="about-artscout" class="section-padding border-top-subtle">
+      <div class="container-fluid px-4 px-lg-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="about-img-wrap">
+              <img src="https://images.unsplash.com/photo-1513519245088-029295050c6b?auto=format&fit=crop&w=1200&q=80" alt="ArtScout Gallery Interior" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-content ps-lg-4">
+              <span class="section-kicker">OUR PHILOSOPHY</span>
+              <h1 class="about-title mt-2 mb-4">ABOUT ARTSCOUT</h1>
+              <p class="about-text mb-4">
+                ArtScout is a curated contemporary art platform dedicated to connecting visionary independent artists with discerning collectors worldwide. We champion works defined by material honesty, spatial clarity, and enduring aesthetic presence.
+              </p>
+              <p class="about-text mb-4">
+                Every piece in our catalogue is selected directly from studio visits and private exhibitions, ensuring provenance, authenticity, and a meaningful dialogue between creator and collector.
+              </p>
+              <a href="#footer" class="btn btn-gallery">LEARN MORE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SUBSCRIBE TO OUR NEWSLETTER -->
+    <section id="newsletter" class="newsletter-section">
+      <div class="container px-4 text-center">
+        <div class="newsletter-box mx-auto">
+          <h2 class="section-title mb-3">SUBSCRIBE TO OUR NEWSLETTER</h2>
+          <p class="newsletter-desc mb-4">
+            Receive private invitations to upcoming exhibitions, newly acquired works, and studio dispatches.
+          </p>
+          <form id="newsletterForm" class="newsletter-form d-flex flex-column flex-sm-row gap-2 justify-content-center" novalidate>
+            <input type="email" id="newsletterEmail" class="form-control newsletter-input" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn-gallery-dark">SUBSCRIBE</button>
+          </form>
+          <p id="newsletterFeedback" class="newsletter-feedback mt-3 mb-0"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="container-fluid px-4 px-lg-5 py-5">
+      <div class="row g-4 align-items-start">
+        <!-- Left: Logo & Short Intro -->
+        <div class="col-lg-4">
+          <a href="#hero" class="brand-logo d-inline-block mb-3">ArtScout</a>
+          <p class="footer-text mb-0">
+            A contemporary art gallery and curatorial platform bridging independent studios and private collections.
+          </p>
+        </div>
+
+        <!-- Center: Navigation Links -->
+        <div class="col-lg-4">
+          <h4 class="footer-heading mb-3">NAVIGATION</h4>
+          <ul class="list-unstyled footer-links d-flex flex-wrap gap-3 mb-0">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#new-arrivals">Artworks</a></li>
+            <li><a href="#featured-artists">Artists</a></li>
+            <li><a href="#about-artscout">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Right: Social Icons & Email -->
+        <div class="col-lg-4 text-lg-end">
+          <h4 class="footer-heading mb-3">CONNECT</h4>
+          <div class="d-flex gap-3 justify-content-lg-end mb-2">
+            <a href="#" class="footer-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-icon" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+            <a href="#" class="footer-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+          <a href="mailto:curatorial@artscout.gallery" class="footer-email">curatorial@artscout.gallery</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom mt-5 pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+        <p class="mb-0 small text-muted">&copy; 2026 ArtScout Gallery. All rights reserved.</p>
+        <p class="mb-0 small text-muted">Curated Contemporary Art</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
