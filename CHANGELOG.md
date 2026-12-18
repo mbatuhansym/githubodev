@@ -14,3 +14,9 @@ Tüm önemli değişiklikler bu dosyada belgelenmektedir.
   - `FEATURED ARTISTS` ve `NEW ARRIVALS` yatay carousel bölümleri.
   - Farklı boyutlu kartlardan oluşan `ART COLLECTIONS` ızgarası.
   - `ABOUT ARTSCOUT` tanıtım bölümü, `SUBSCRIBE TO OUR NEWSLETTER` formu ve 3 sütunlu Footer.
+- **ARTWORKS** ikinci sayfası ([artworks.html](file:///c:/Users/Excalibur/Documents/githubodev/artworks.html) ve `js/artworks.js`) eklendi:
+  - `ON VIEW` / `ARTWORKS` tam genişlikte giriş banner'ı.
+  - Çoklu filtreleme paneli (`PRICE`, `COLOR`, `SIZE`, `ORIENTATION`, `STYLE`, `MEDIUM`, `ARTIST`, `AVAILABILITY`), `REMOVE ALL` temizleme butonu ve mobilde açılır/kapanır yapı.
+  - Dinamik eser sayacı, `SORT BY` sıralama (`FEATURED`, `PRICE LOW TO HIGH`, `PRICE HIGH TO LOW`, `NEWEST`), aktif filtre etiketleri ve boş durum (`NO ARTWORKS FOUND`) yönetimi.
+  - 4/2/1 sütunlu duyarlı galeri ızgarası, `LOAD MORE` butonu ve eser detay modal penceresi.
+  - Ana sayfadaki kategori kartları ve `ARTWORKS` bağlantıları ilgili filtrelerle `artworks.html` sayfasına yönlendirildi.
