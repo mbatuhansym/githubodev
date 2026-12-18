@@ -110,7 +110,12 @@ h1, h2, h3, .brand-logo {
 
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
-  opacity: 0.6;
+  opacity: 0.75;
+}
+
+.navbar-nav .nav-link.active {
+  opacity: 1;
+  border-bottom: 1.5px solid var(--ink-black);
 }
 
 .custom-dropdown .dropdown-menu {
@@ -176,6 +181,7 @@ h1, h2, h3, .brand-logo {
 
 .hero-text-box {
   max-width: 480px;
+  transition: opacity 0.3s ease;
 }
 
 .hero-title {
@@ -437,15 +443,15 @@ h1, h2, h3, .brand-logo {
 }
 
 .collection-wide {
-  height: 380px;
+  height: 400px;
 }
 
 .collection-tall {
-  height: 380px;
+  height: 400px;
 }
 
 .collection-square {
-  height: 380px;
+  height: 360px;
 }
 
 .collection-card img {

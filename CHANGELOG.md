@@ -20,3 +20,10 @@ Tüm önemli değişiklikler bu dosyada belgelenmektedir.
   - Dinamik eser sayacı, `SORT BY` sıralama (`FEATURED`, `PRICE LOW TO HIGH`, `PRICE HIGH TO LOW`, `NEWEST`), aktif filtre etiketleri ve boş durum (`NO ARTWORKS FOUND`) yönetimi.
   - 4/2/1 sütunlu duyarlı galeri ızgarası, `LOAD MORE` butonu ve eser detay modal penceresi.
   - Ana sayfadaki kategori kartları ve `ARTWORKS` bağlantıları ilgili filtrelerle `artworks.html` sayfasına yönlendirildi.
+
+### Changed
+- Aktif menü bağlantıları (`HOME`, `ARTWORKS`) alt çizgi göstergesiyle belirginleştirildi.
+- Hero Carousel geçişlerine yumuşak `opacity` animasyonu eklendi.
+- `ART COLLECTIONS` kart yükseklikleri ve bölüm boşlukları dengelendi.
+- `index.html` ve `artworks.html` sayfalarına SEO meta açıklamaları (`meta description`) eklendi.
+- Yerel görseller için ayrı `images/` klasörü ve `images/README.md` dosyası oluşturuldu.

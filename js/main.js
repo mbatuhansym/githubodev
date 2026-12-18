@@ -53,11 +53,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updateHeroSlide(index) {
     const slide = heroSlides[index];
-    heroTitle.innerHTML = slide.title;
-    heroDesc.textContent = slide.desc;
-    heroImage.src = slide.img;
-    heroImage.alt = slide.alt;
-    heroIndex.textContent = String(index + 1).padStart(2, '0');
+    const textBox = document.querySelector('.hero-text-box');
+    heroImage.style.opacity = '0';
+    if (textBox) textBox.style.opacity = '0';
+
+    setTimeout(() => {
+      heroTitle.innerHTML = slide.title;
+      heroDesc.textContent = slide.desc;
+      heroImage.src = slide.img;
+      heroImage.alt = slide.alt;
+      heroIndex.textContent = String(index + 1).padStart(2, '0');
+      heroImage.style.opacity = '1';
+      if (textBox) textBox.style.opacity = '1';
+    }, 200);
   }
 
   if (heroPrev && heroNext) {
